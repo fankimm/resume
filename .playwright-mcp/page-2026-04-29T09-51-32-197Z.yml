@@ -1,0 +1,411 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e7]:
+        - img [ref=e9]
+        - img "그룹바이 로고" [ref=e10] [cursor=pointer]
+      - generic [ref=e11]:
+        - navigation [ref=e12]:
+          - link "스카우트 제안받기" [ref=e13] [cursor=pointer]:
+            - /url: /scouts
+            - heading "스카우트 제안받기" [level=2] [ref=e14]
+          - link "채용 공고" [ref=e15] [cursor=pointer]:
+            - /url: /positions
+            - heading "채용 공고" [level=2] [ref=e16]
+          - link "이력서 팁" [ref=e17] [cursor=pointer]:
+            - /url: /landing/resume
+            - heading "이력서 팁" [level=2] [ref=e18]
+          - link "연봉 진단" [ref=e19] [cursor=pointer]:
+            - /url: /salary-analysis/landing
+            - heading "연봉 진단" [level=2] [ref=e20]
+        - generic [ref=e22]:
+          - img [ref=e26] [cursor=pointer]
+          - generic [ref=e29]:
+            - button "회원가입 · 로그인" [ref=e30] [cursor=pointer]
+            - link "기업 서비스" [ref=e31] [cursor=pointer]:
+              - /url: /biz
+              - button "기업 서비스" [ref=e32]
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - generic [ref=e40]: AI 시대, 새로운 이력서 문법
+          - heading "기업은 이제 AI핵심인재 를 원합니다" [level=1] [ref=e42]:
+            - generic [ref=e43]: 기업은 이제
+            - generic [ref=e44]:
+              - generic [ref=e45]: AI핵심인재
+              - text: 를
+            - generic [ref=e46]: 원합니다
+          - paragraph [ref=e48]:
+            - text: AI 시대, 당신의 문제 해결 경험이 곧 경쟁력입니다.
+            - text: 프로필을 AI핵심인재로 업그레이드하고, 기업의 먼저 온 제안을 받아보세요.
+          - generic [ref=e50]:
+            - link "AI핵심인재로 등록하기" [ref=e51] [cursor=pointer]:
+              - /url: /landing/ai-talent
+              - button "AI핵심인재로 등록하기" [ref=e52]:
+                - img [ref=e53]
+                - generic [ref=e55]: AI핵심인재로 등록하기
+                - img [ref=e56]
+            - generic [ref=e58]:
+              - generic [ref=e59]: 평균 3분
+              - generic [ref=e60]: 내 경험만 작성하면 완료
+        - generic [ref=e62]:
+          - link "AI 핵심인재 채용중 AI Agent Engineer 미리디 AI를 적극적으로 활용하는 기업이 AI 핵심인재를 찾고 있습니다 채용 공고 보기" [ref=e64] [cursor=pointer]:
+            - /url: https://groupby.kr/positions/9602?from=ai-talent
+            - generic [ref=e65]: AI 핵심인재 채용중
+            - generic [ref=e67]: AI Agent Engineer
+            - generic [ref=e68]: 미리디
+            - generic [ref=e69]: AI를 적극적으로 활용하는 기업이 AI 핵심인재를 찾고 있습니다
+            - generic [ref=e70]:
+              - text: 채용 공고 보기
+              - img [ref=e71]
+          - link "AI 핵심인재 채용중 AI-native PM 비개발 · 기획 직군 프로덕트 매니저도 AI 네이티브 역량을 채용 기준으로 채용 공고 보기" [ref=e73] [cursor=pointer]:
+            - /url: https://groupby.kr/positions/9927?from=ai-talent
+            - generic [ref=e74]: AI 핵심인재 채용중
+            - generic [ref=e76]: AI-native PM
+            - generic [ref=e77]: 비개발 · 기획 직군
+            - generic [ref=e78]: 프로덕트 매니저도 AI 네이티브 역량을 채용 기준으로
+            - generic [ref=e79]:
+              - text: 채용 공고 보기
+              - img [ref=e80]
+          - link "AI 핵심인재 채용중 Junior Global Business Manager 주니어 · 비즈니스 직군 비개발 · 주니어도 AI로 문제 해결하는 인재를 찾는 중 채용 공고 보기" [ref=e82] [cursor=pointer]:
+            - /url: https://groupby.kr/positions/9101?from=ai-talent
+            - generic [ref=e83]: AI 핵심인재 채용중
+            - generic [ref=e85]: Junior Global Business Manager
+            - generic [ref=e86]: 주니어 · 비즈니스 직군
+            - generic [ref=e87]: 비개발 · 주니어도 AI로 문제 해결하는 인재를 찾는 중
+            - generic [ref=e88]:
+              - text: 채용 공고 보기
+              - img [ref=e89]
+          - generic [ref=e91]: 지금 채용 중인 포지션
+      - generic [ref=e94]:
+        - generic [ref=e96]:
+          - generic [ref=e99]: 시장이 증명한 신호
+          - heading "AI핵심인재는 이미 주목받고 있습니다" [level=2] [ref=e100]:
+            - text: AI핵심인재는
+            - text: 이미 주목받고 있습니다
+        - generic [ref=e101]:
+          - generic [ref=e104]:
+            - generic [ref=e106]: 0%
+            - generic [ref=e107]: 연봉 상승
+            - generic [ref=e108]: AI 역량 미보유자 대비 AI 인재의 연봉이 56% 높다
+            - generic [ref=e109]: "출처: PwC"
+          - generic [ref=e112]:
+            - generic [ref=e114]: 0%
+            - generic [ref=e115]: 억대 연봉
+            - generic [ref=e116]: 국내 대기업 AI 인재에게 억대 연봉 지급 의향
+            - generic [ref=e117]: "출처: 한국경제"
+          - generic [ref=e120]:
+            - generic [ref=e122]: 0%
+            - generic [ref=e123]: 채용예정
+            - generic [ref=e124]: 신규인력 중 66%를 AI역량 있는 사람으로만 채용 예정
+            - generic [ref=e125]: "출처: MS·LinkedIn"
+        - paragraph [ref=e127]: 기업이 찾는 AI핵심인재는 어떤 사람일까요?
+      - generic [ref=e129]:
+        - generic [ref=e131]:
+          - generic [ref=e134]: 네 가지 축 · 하나만 해당해도 OK
+          - heading "기업이 찾는 AI핵심인재" [level=2] [ref=e135]:
+            - text: 기업이 찾는
+            - generic [ref=e136]: AI핵심인재
+        - generic [ref=e137]:
+          - generic [ref=e139] [cursor=pointer]:
+            - img [ref=e141]
+            - generic [ref=e143]: 업무 AI 활용
+            - generic [ref=e144]: 일하는 방식에 AI를 녹여내 개인 생산성을 2배로
+            - generic [ref=e145]: 01 / 04
+          - generic [ref=e147] [cursor=pointer]:
+            - img [ref=e149]
+            - generic [ref=e152]: 조직 AX
+            - generic [ref=e153]: 팀 전체의 업무 방식을 AI로 혁신
+            - generic [ref=e154]: 02 / 04
+          - generic [ref=e156] [cursor=pointer]:
+            - img [ref=e158]
+            - generic [ref=e161]: 제품·서비스 제작
+            - generic [ref=e162]: AI 기반 제품을 실제 유저에게 배포한 경험
+            - generic [ref=e163]: 03 / 04
+          - generic [ref=e165] [cursor=pointer]:
+            - img [ref=e167]
+            - generic [ref=e170]: AI 리서치
+            - generic [ref=e171]: AI 모델 성능 개선과 기술적 한계 극복
+            - generic [ref=e172]: 04 / 04
+        - paragraph [ref=e174]:
+          - text: 기업이 찾는 건 단순히 AI를 쓰는 사람이 아니라,
+          - text: AI로 문제를 해결해본 사람입니다.
+      - generic [ref=e176]:
+        - heading "혹시, 이런 경험 있으신가요?" [level=2] [ref=e178]
+        - generic [ref=e179]:
+          - generic [ref=e181]:
+            - img [ref=e183]
+            - generic [ref=e185]: “AI로 업무 자동화하여 주당 10시간 절약”
+          - generic [ref=e187]:
+            - img [ref=e189]
+            - generic [ref=e191]: “AI 워크플로우 설계·전파하여 팀 생산성 향상”
+          - generic [ref=e193]:
+            - img [ref=e195]
+            - generic [ref=e197]: “AI 기능을 적용한 실제 서비스 제작”
+          - generic [ref=e199]:
+            - img [ref=e201]
+            - generic [ref=e203]: “AI 모델 연구 및 논문 구현”
+        - generic [ref=e205]:
+          - generic [ref=e206]: 그렇다면, 당신도 AI핵심인재입니다.
+          - link "지금 바로 등록해보세요" [ref=e207] [cursor=pointer]:
+            - /url: /landing/ai-talent
+            - button "지금 바로 등록해보세요" [ref=e208]:
+              - img [ref=e209]
+              - generic [ref=e211]: 지금 바로 등록해보세요
+              - img [ref=e212]
+      - generic [ref=e214]:
+        - generic [ref=e216]:
+          - paragraph [ref=e217]: 기업 채용담당자는 하루에 수백 개의 프로필을 검토하지만,
+          - heading "AI핵심인재는" [level=2] [ref=e218]
+          - heading "가장 먼저 보여집니다" [level=2] [ref=e219]:
+            - generic [ref=e220]: 가장 먼저
+            - generic [ref=e221]: 보여집니다
+        - generic [ref=e223]:
+          - article [ref=e224]:
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - img [ref=e228]
+                - generic [ref=e230]: AI 핵심인재
+              - generic [ref=e231]:
+                - generic [ref=e232]:
+                  - img [ref=e234]
+                  - generic [ref=e236]:
+                    - generic [ref=e237]:
+                      - generic [ref=e238]: 김그룹
+                      - generic [ref=e239]: 2년
+                    - generic [ref=e240]: 퍼포먼스 마케터, PM/PO
+                - generic [ref=e241]:
+                  - generic [ref=e242]: AI
+                  - paragraph [ref=e243]: 퍼포먼스 마케팅 AI 에이전트로 회원가입 수 200% 향상 / 마케팅 리소스 50% 감소
+                - generic [ref=e244]:
+                  - generic [ref=e245]: 경력
+                  - generic [ref=e246]:
+                    - img [ref=e248]
+                    - generic [ref=e250]: 주식회사 유니콘
+                    - generic [ref=e251]: 마케팅 AX
+                - generic [ref=e253]:
+                  - generic [ref=e254]: 채용담당자 관심도
+                  - generic [ref=e255]: 매우 높음
+          - article [ref=e258]:
+            - generic [ref=e259]:
+              - img [ref=e261]
+              - generic [ref=e263]:
+                - generic [ref=e264]:
+                  - generic [ref=e265]: 김이직
+                  - generic [ref=e266]: 3년
+                - generic [ref=e267]: CRM 마케터
+            - generic [ref=e268]:
+              - generic [ref=e269]: 경력
+              - generic [ref=e270]:
+                - img [ref=e272]
+                - generic [ref=e274]: 주식회사 세미콜론
+                - generic [ref=e275]: 주니어 마케터
+          - article [ref=e276]:
+            - generic [ref=e277]:
+              - img [ref=e279]
+              - generic [ref=e281]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]: 박채용
+                  - generic [ref=e284]: 5년
+                - generic [ref=e285]: 퍼포먼스 마케터, UI/UX 디자이너
+            - generic [ref=e286]:
+              - generic [ref=e287]: 경력
+              - generic [ref=e288]:
+                - img [ref=e290]
+                - generic [ref=e292]: 주식회사 퍼포먼스
+                - generic [ref=e293]: 마케팅 리드
+          - article [ref=e294]:
+            - generic [ref=e295]:
+              - img [ref=e297]
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: 정합격
+                  - generic [ref=e302]: 3년
+                - generic [ref=e303]: 인플루언서 마케터, 바이럴 마케터
+            - generic [ref=e304]:
+              - generic [ref=e305]: 경력
+              - generic [ref=e306]:
+                - img [ref=e308]
+                - generic [ref=e310]: 주식회사 바이럴
+                - generic [ref=e311]: 인플루언서 마케터
+      - generic [ref=e313]:
+        - generic [ref=e315]:
+          - paragraph [ref=e316]: AI핵심인재가 되면?
+          - heading "내 프로필이" [level=2] [ref=e317]
+          - heading "이렇게 바뀝니다" [level=2] [ref=e318]:
+            - generic [ref=e319]: 이렇게
+            - generic [ref=e320]: 바뀝니다
+          - generic [ref=e322]:
+            - generic [ref=e323]:
+              - img [ref=e325]
+              - generic [ref=e327]:
+                - generic [ref=e328]:
+                  - generic [ref=e329]: 김그룹
+                  - generic [ref=e330]: 2년
+                - generic [ref=e331]: 프론트엔드
+            - generic [ref=e332]:
+              - generic [ref=e333]: 자기소개
+              - generic [ref=e334]: 어릴 적부터 성실함과 책임감을 바탕으로 맡은 일을 끝까지 해내며 성장해왔습니다. 이러한 경험을 통해 어떤 환경에서도 빠르게 적응하고...
+            - generic [ref=e335]:
+              - generic [ref=e336]: 경력
+              - generic [ref=e337]:
+                - img [ref=e339]
+                - generic [ref=e341]:
+                  - generic [ref=e342]: 주식회사 유니콘
+                  - generic [ref=e343]: 퍼포먼스 마케터
+                  - generic [ref=e344]: 2024.08.01 ~ 현재
+            - generic [ref=e345]:
+              - generic [ref=e346]: 학력
+              - generic [ref=e347]:
+                - img [ref=e349]
+                - generic [ref=e351]:
+                  - generic [ref=e352]: "**** 대학교"
+                  - generic [ref=e353]:
+                    - generic [ref=e354]: 커뮤니케이션학과
+                    - generic [ref=e355]: 학사
+                    - generic [ref=e356]: 졸업
+            - generic [ref=e358]:
+              - generic [ref=e359]: 채용담당자 관심도
+              - generic [ref=e360]: 보통
+        - generic [ref=e365]:
+          - generic [ref=e366]:
+            - img [ref=e368]
+            - generic [ref=e370]: AI 핵심인재
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - img [ref=e374]
+              - generic [ref=e376]:
+                - generic [ref=e377]:
+                  - generic [ref=e378]: 김그룹
+                  - generic [ref=e379]: 2년
+                - generic [ref=e380]: 프론트엔드
+            - generic [ref=e381]:
+              - generic [ref=e382]:
+                - generic [ref=e383]:
+                  - img [ref=e384]
+                  - generic [ref=e387]: AI 활용 문제해결 경험
+                - generic [ref=e388]:
+                  - generic [ref=e389]:
+                    - generic [ref=e390]: AI로 제품/서비스 제작
+                    - generic [ref=e391]: 회사 경험
+                  - paragraph [ref=e392]: 퍼포먼스 마케팅 AI 에이전트로 회원가입 수 200% 향상
+                  - generic [ref=e393]:
+                    - generic [ref=e394]: Claude Cowork
+                    - generic [ref=e395]: Orchestration
+                    - generic [ref=e396]: RAG
+              - generic [ref=e397]:
+                - generic [ref=e398]:
+                  - img [ref=e399]
+                  - generic [ref=e402]: AI 학습을 위한 노력
+                - paragraph [ref=e403]: 새로운 정보는 주로 스레드, 레딧, 인스타그램을 통해 접합니다. 해당 채널들을 통해 새로운 유즈케이스를 접하면 저장해두었다가, 오전에 1시간씩 관심있는 유즈케...
+              - generic [ref=e404]:
+                - generic [ref=e405]:
+                  - img [ref=e406]
+                  - generic [ref=e409]: AI 가치관
+                - paragraph [ref=e410]: 저는 AI로 정보와 기회의 격차를 줄이는 문제를 가장 풀고 싶습니다. 교육, 금융, 의료처럼 정보 접근성 차이가 삶의 결과를 크게 바꾸는 영역에서, 누구나 더 좋은 ...
+            - generic [ref=e412]:
+              - generic [ref=e413]: 채용담당자 관심도
+              - generic [ref=e414]: 매우 높음
+      - generic [ref=e418]:
+        - generic [ref=e420]:
+          - heading "기업이 보고 싶은" [level=2] [ref=e421]:
+            - generic [ref=e422]: 기업이
+            - generic [ref=e423]: 보고 싶은
+          - heading "정보를 작성합니다" [level=2] [ref=e424]
+          - paragraph [ref=e425]: 각 항목을 클릭하여 기업의 실제 니즈를 파악해보세요.
+        - generic [ref=e426]:
+          - generic [ref=e428]:
+            - button "AI 활용 문제해결경험" [ref=e429] [cursor=pointer]:
+              - generic [ref=e430]:
+                - img [ref=e431]
+                - generic [ref=e433]: AI 활용 문제해결경험
+              - img [ref=e434]
+            - generic [ref=e436]: 비판적 사고와 문제 정의 능력, 비즈니스 성과 등을 종합적으로 판단할 수 있어요.
+          - generic [ref=e438]:
+            - button "AI학습을 위한 노력" [ref=e439] [cursor=pointer]:
+              - generic [ref=e440]:
+                - img [ref=e441]
+                - generic [ref=e444]: AI학습을 위한 노력
+              - img [ref=e445]
+            - generic [ref=e447]: 빠른 학습속도와 새로운 것을 받아들이는 태도를 볼 수 있어요.
+          - generic [ref=e449]:
+            - button "AI 가치관" [ref=e450] [cursor=pointer]:
+              - generic [ref=e451]:
+                - img [ref=e452]
+                - generic [ref=e454]: AI 가치관
+              - img [ref=e455]
+            - generic [ref=e457]: 정답이 없는 질문에서 기업이 원하는 인재상에 맞는 사람인지 판단할 수 있어요.
+          - generic [ref=e459]:
+            - button "논문 및 연구경험" [ref=e460] [cursor=pointer]:
+              - generic [ref=e461]:
+                - img [ref=e462]
+                - generic [ref=e465]: 논문 및 연구경험
+              - img [ref=e466]
+            - generic [ref=e468]: AI리서처(연구직)을 채용하는 기업이 구직자의 연구역량을 가늠할 수 있어요.
+      - generic [ref=e470]:
+        - generic [ref=e474]: 내 경험만 작성하면 바로 업그레이드
+        - heading "지금 바로 등록하고, 경쟁력을 높이세요" [level=2] [ref=e476]:
+          - text: 지금 바로 등록하고,
+          - text: 경쟁력을 높이세요
+        - link "AI핵심인재로 등록하기" [ref=e478] [cursor=pointer]:
+          - /url: /landing/ai-talent
+          - button "AI핵심인재로 등록하기" [ref=e479]:
+            - img [ref=e480]
+            - generic [ref=e482]: AI핵심인재로 등록하기
+            - img [ref=e483]
+        - generic [ref=e486]:
+          - generic [ref=e487]:
+            - img [ref=e488]
+            - generic [ref=e490]: 먼저 등록할수록 유리
+          - generic [ref=e491]:
+            - img [ref=e492]
+            - generic [ref=e494]: 더 많은 기업 제안
+          - generic [ref=e495]:
+            - img [ref=e496]
+            - generic [ref=e498]: 언제든지 수정 가능
+    - generic [ref=e500]:
+      - link "그룹바이 로고" [ref=e501] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e502]:
+          - img [ref=e504]
+          - img "그룹바이 로고" [ref=e505]
+      - generic [ref=e506]:
+        - generic [ref=e507]:
+          - link "블로그" [ref=e508] [cursor=pointer]:
+            - /url: https://groupby.careers/
+          - link "커뮤니티" [ref=e509] [cursor=pointer]:
+            - /url: https://tally.so/r/npXAdP
+          - link "이용약관" [ref=e510] [cursor=pointer]:
+            - /url: https://mulberry-capacity-322.notion.site/c518d1a932534e89b05d931ed5065af5?pvs=4
+          - link "문의" [ref=e511] [cursor=pointer]:
+            - /url: https://accounts.kakao.com/login?continue=http%3A%2F%2Fpf.kakao.com%2F_xjWPxoK%2Fchat
+          - link "개인정보 처리방침" [ref=e512] [cursor=pointer]:
+            - /url: https://mulberry-capacity-322.notion.site/b2a5d9a7096a4057a9edb9a184f0d6c2?pvs=4
+        - generic [ref=e513]:
+          - generic [ref=e514]: (주)그룹바이HR | 서울특별시 영등포구 영등포로 150 C동 908호
+          - generic [ref=e515]: "대표 : 임진하 / 박상민"
+          - generic [ref=e516]: "사업자등록 : 333-88-02226"
+          - generic [ref=e517]: "유료직업소개업 등록번호 : 제 2005-3180270-14-5-00019호"
+          - generic [ref=e518]: "직업정보제공사업 신고번호 : J1200020230023"
+          - generic [ref=e519]: "문의 : hello_world@groupby.biz | 070-8018-7502 (평일 오전 10시 ~ 오후 6시)"
+      - generic [ref=e520]:
+        - link "instagram" [ref=e521] [cursor=pointer]:
+          - /url: https://www.instagram.com/groupby_official/
+          - generic [ref=e522]:
+            - img [ref=e524]
+            - img "instagram" [ref=e525]
+        - link "kakaotalk" [ref=e526] [cursor=pointer]:
+          - /url: https://pf.kakao.com/_xjWPxoK/chat
+          - generic [ref=e527]:
+            - img [ref=e529]
+            - img "kakaotalk" [ref=e530]
+        - link "youtube" [ref=e531] [cursor=pointer]:
+          - /url: https://www.youtube.com/channel/UCr3XL4ChVNatcNPcIjtlQbA
+          - generic [ref=e532]:
+            - img [ref=e534]
+            - img "youtube" [ref=e535]
+  - alert [ref=e536]
+  - button "그룹바이 상담 버튼" [ref=e538]:
+    - generic [ref=e539] [cursor=pointer]:
+      - generic [ref=e540]: 그룹바이 상담 버튼
+      - img [ref=e542]
