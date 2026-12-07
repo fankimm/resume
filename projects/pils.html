@@ -161,11 +161,11 @@
         </div>
         <div class="psr-card">
           <p class="psr-label solution">Solution</p>
-          <p>NextAuth를 활용한 세션 기반 인증과 미들웨어 레벨의 역할별 라우트 가드 구현. 서버 컴포넌트에서의 세션 검증으로 보안 강화.</p>
+          <p>NextAuth 세션 인증에 역할별 화면 허용 목록을 두어, 권한 없는 화면은 진입 단계에서 돌려보냄. 백엔드 호출은 서버 중계(BFF)가 세션을 확인한 뒤 토큰을 붙여 보내 브라우저에 토큰이 남지 않게 함.</p>
         </div>
         <div class="psr-card">
           <p class="psr-label result">Result</p>
-          <p>역할별 완전한 접근 분리 달성. 인증되지 않은 접근 시도 0건 유지.</p>
+          <p>관리자&middot;일반 사용자&middot;미인증 세 경우의 접근 제어를 Playwright 테스트로 고정 &mdash; 미인증 접근은 로그인으로, 권한 없는 화면은 홈으로 돌아가는지 자동 확인.</p>
         </div>
       </div>
 
@@ -180,7 +180,7 @@
         </div>
         <div class="psr-card">
           <p class="psr-label result">Result</p>
-          <p>배포 전 자동화된 품질 검증으로 프로덕션 버그 최소화. 테스트 커버리지 91% 달성.</p>
+          <p>테스트 파일 18개&middot;시나리오 90개로 접근 제어, 감사 로그, 소명, 리포트 화면을 배포 전에 자동 확인.</p>
         </div>
       </div>
     </div>

@@ -493,7 +493,7 @@
             <li><strong>사용자 행동 계측을 직접 설계&middot;구축</strong> &mdash; 유입 경로&middot;검색어&middot;체류시간&middot;재방문&middot;평점을 수집하는 이벤트 스키마부터 집계 로직과 공개 대시보드까지. GA 등 외부 분석 도구 미사용, <span class="metric">100% 자체 구현</span></li>
             <li><span class="metric">13개 언어 i18n</span> &mdash; UI와 게임 데이터 현지화에 더해 커뮤니티 글 <strong>자동 번역&middot;원문 전환</strong> 구현. 프랑스어 사용자 제보로 데이터 오류를 수정하는 등 지역별 피드백을 반영</li>
             <li><strong>SEO</strong>: 언어별 SSG + hreflang + JSON-LD 구조화 데이터(FAQ&middot;레시피) + sitemap 자동 생성 &rarr; <strong>검색이 최대 유입 채널</strong>(Google&middot;Bing)</li>
-            <li>탐색&middot;검색 흐름을 반복 개선(3단계 카테고리 탐색 도입, 아이템 코드 검색 확장) &middot; 광고 네트워크(Ezoic) 연동 &middot; 관리형 클라우드 &rarr; <strong>셀프호스팅(Bun&middot;Hono&middot;SQLite) 이전</strong>으로 운영비 제거</li>
+            <li>탐색&middot;검색 흐름을 반복 개선(3단계 카테고리 탐색 도입, 아이템 코드 검색 확장) &middot; 광고 네트워크(Ezoic) 연동 &middot; 사용자 급증으로 Vercel 무료 사용량 초과 &rarr; <strong>Mac mini 셀프호스팅(Bun&middot;Hono&middot;SQLite) 이전</strong></li>
           </ul>
         </div>
 
@@ -502,7 +502,7 @@
           <ul class="exp-items">
             <li>기존 도구가 Windows 전용이라 macOS에서 쓸 CLI 도구를 <strong>C++로 직접 구현</strong> &mdash; 개발자 전직 당시 포트폴리오</li>
             <li>세이브 파일을 바이너리로 분석해 값 변경 전후를 비교하며 주소를 좁히고, 체크섬 중복 필드를 판별</li>
-            <li>다중 슬롯 편집이 깨지는 문제를 <span class="metric">2주간 추적</span> &mdash; 데이터가 바이트가 아닌 <strong>비트 단위로 패킹</strong>(슬롯당 19비트)되어 경계가 어긋난 것이 원인. 첫 슬롯이 우연히 맞아떨어져 잘못된 가설이 확증됐던 사례</li>
+            <li>다중 슬롯 편집이 깨지는 문제를 <span class="metric">1주일간 추적</span> &mdash; 데이터가 바이트가 아닌 <strong>비트 단위로 패킹</strong>(슬롯당 19비트)되어 경계가 어긋난 것이 원인. 첫 슬롯이 우연히 맞아떨어져 잘못된 가설이 확증됐던 사례</li>
           </ul>
         </div>
       </div>

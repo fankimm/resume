@@ -496,7 +496,7 @@
             <li><span class="metric">13개 언어</span> 지원 &mdash; UI뿐 아니라 게임 내 아이템명까지 현지화, 언어별 SSG로 검색 유입 확보(Google&middot;Bing 검색이 최대 유입원)</li>
             <li>공식 API가 없어 게임 Lua 소스코드에서 레시피&middot;아이템 데이터를 추출&middot;구조화하는 파이프라인을 직접 구축</li>
             <li><span class="metric">37개 라우트</span> &middot; 재료 조합 시뮬레이터, 캐릭터/보스 정보, 콘솔 명령어 등 검색&middot;탐색&middot;상세 흐름 전반 &middot; Service Worker 기반 오프라인 지원 PWA</li>
-            <li>외부 애널리틱스 없이 <strong>사용자 분석 시스템을 자체 구축</strong> &mdash; 수집&middot;집계&middot;대시보드 전 계층 구현. 관리형 클라우드에서 <strong>셀프호스팅(Bun&middot;Hono&middot;SQLite)으로 이전</strong>해 운영 비용 제거</li>
+            <li>외부 애널리틱스 없이 <strong>사용자 분석 시스템을 자체 구축</strong> &mdash; 수집&middot;집계&middot;대시보드 전 계층 구현. 사용자 급증으로 Vercel 무료 사용량을 넘자 <strong>Mac mini 셀프호스팅(Bun&middot;Hono&middot;SQLite)으로 이전</strong>해 운영 중</li>
           </ul>
         </div>
 
@@ -505,7 +505,7 @@
           <ul class="exp-items">
             <li>기존 도구가 Windows 전용이라 macOS에서 쓸 CLI 도구를 <strong>C++로 직접 구현</strong> &mdash; 개발자 전직 당시 포트폴리오</li>
             <li>세이브 파일을 바이너리로 분석해 값 변경 전후를 비교하며 주소를 좁히고, 체크섬 중복 필드를 판별</li>
-            <li>다중 슬롯 편집이 깨지는 문제를 <span class="metric">2주간 추적</span> &mdash; 데이터가 바이트가 아닌 <strong>비트 단위로 패킹</strong>(슬롯당 19비트)되어 경계가 어긋난 것이 원인. 첫 슬롯이 우연히 맞아떨어져 잘못된 가설이 확증됐던 사례</li>
+            <li>다중 슬롯 편집이 깨지는 문제를 <span class="metric">1주일간 추적</span> &mdash; 데이터가 바이트가 아닌 <strong>비트 단위로 패킹</strong>(슬롯당 19비트)되어 경계가 어긋난 것이 원인. 첫 슬롯이 우연히 맞아떨어져 잘못된 가설이 확증됐던 사례</li>
           </ul>
         </div>
       </div>
