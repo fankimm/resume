@@ -103,12 +103,12 @@
         <span>Personal</span>
       </div>
       <p class="project-intro">
-        몬스터헌터 게임의 세이브 파일을 헥스 에디터로 분석하여 바이너리 데이터 구조를 역공학.
-        메모리 오프셋 분석을 통해 특정 값을 수정할 수 있는 세이브 에디터를 C/C++로 구현.
+        몬스터헌터 더블크로스의 세이브 파일을 헥스 비교로 분석해 아이템 박스의 데이터 구조를 알아내고,
+        아이템 종류와 수량을 고치는 macOS용 CLI 에디터를 C++로 구현. 개발자 전직 당시 포트폴리오.
       </p>
       <div class="tech-stack">
         <span>C/C++</span><span>Hex Analysis</span><span>Reverse Engineering</span>
-        <span>Binary Parsing</span><span>Memory Offset</span>
+        <span>Binary Parsing</span><span>macOS</span>
       </div>
     </div>
 
@@ -116,9 +116,9 @@
       <h3 class="section-title">프로젝트 배경</h3>
       <div class="card">
         <p>
-          게임 세이브 파일의 내부 구조에 대한 호기심에서 시작. 공식 문서나 SDK 없이
-          순수하게 바이너리 파일을 분석하여 데이터 구조를 파악하고, 특정 값을 수정하는 도구를 만들었습니다.
-          프로그래밍 초기에 진행한 프로젝트로, 저수준 데이터 처리와 바이너리 분석의 기초를 다지는 계기가 되었습니다.
+          당시 세이브 에디터는 Windows용만 있었고 macOS에서 쓸 수 있는 것이 없어 직접 만들기 시작했습니다.
+          공식 문서나 SDK 없이 세이브 파일만 보고 구조를 알아내야 했고,
+          프로그래밍을 막 시작한 시기에 저수준 데이터 처리의 기초를 다진 프로젝트입니다.
         </p>
       </div>
     </div>
@@ -126,24 +126,27 @@
     <div class="section">
       <h3 class="section-title">분석 과정</h3>
       <div class="card">
-        <h4>1. 바이너리 분석</h4>
-        <p>HxD 등의 헥스 에디터로 세이브 파일을 열어 데이터 패턴을 관찰. 게임 내 값을 변경한 후 세이브 파일의 diff를 비교하여 오프셋 위치 특정.</p>
+        <h4>1. 헥스 비교</h4>
+        <p>게임 안에서 아이템을 바꾼 뒤 세이브 파일을 다시 떠서 앞뒤를 비교하는 방식으로 아이템 박스 영역을 찾음.</p>
       </div>
       <div class="card">
-        <h4>2. 데이터 구조 매핑</h4>
-        <p>반복적인 비교 분석을 통해 캐릭터 스탯, 아이템, 장비, 재화 등의 오프셋 테이블 구축.</p>
+        <h4>2. 잘못된 가설</h4>
+        <p>아이템 데이터가 바이트 단위일 거라 보고 접근. 첫 번째 슬롯 수정은 성공했지만 두 번째 슬롯을 건드리면 첫 번째까지 깨졌음. 첫 슬롯이 우연히 맞아떨어진 탓에 틀린 가설을 오래 붙들고 있었음.</p>
+      </div>
+      <div class="card">
+        <h4>3. 비트 단위 패킹</h4>
+        <p>1주일간의 비교 끝에 데이터가 바이트 경계를 무시하고 비트 단위로 이어 붙어 있다는 것을 발견.</p>
         <div class="code-block">
-<span class="code-comment">// 세이브 파일 오프셋 구조 (예시)</span>
-Offset 0x0000 ~ 0x000F : Header / Checksum
-Offset 0x0010 ~ 0x001F : Character Name (UTF-8)
-Offset 0x0048 ~ 0x004B : Zenny (uint32, LE)
-Offset 0x0050 ~ 0x0053 : HR Points (uint32, LE)
-Offset 0x0100 ~ 0x03FF : Equipment Slots
+<span class="code-comment">// 아이템 슬롯 구조</span>
+슬롯 하나 = 19비트
+  [0..11]   아이템 ID (12비트)
+  [12..18]  수량 (7비트)
+N번째 슬롯의 시작 = (N-1) × 19 비트
         </div>
       </div>
       <div class="card">
-        <h4>3. 에디터 구현</h4>
-        <p>C/C++로 바이너리 파일 I/O를 구현하고, 특정 오프셋의 값을 읽고 쓰는 CLI 도구 개발. 체크섬 검증 우회를 위한 재계산 로직 포함.</p>
+        <h4>4. 에디터 구현과 소스 복원</h4>
+        <p>비트 단위 읽기&middot;쓰기 로직을 구현해 CLI 에디터를 완성. 당시엔 Git을 몰라 소스가 유실됐고, 2026년에 남아 있던 바이너리에서 문자열과 구조를 추출해 AI와 함께 소스를 복원.</p>
       </div>
     </div>
 
@@ -151,11 +154,10 @@ Offset 0x0100 ~ 0x03FF : Equipment Slots
       <h3 class="section-title">배운 것</h3>
       <div class="card">
         <ul class="highlight-list">
-          <li>바이너리 파일 구조와 엔디안(Little/Big Endian)에 대한 이해</li>
-          <li>메모리 오프셋 기반의 저수준 데이터 접근</li>
-          <li>C/C++의 파일 I/O와 포인터 조작</li>
-          <li>체크섬/해시 검증 메커니즘의 이해</li>
-          <li>문서 없이 바이너리를 분석하는 리버스 엔지니어링 방법론</li>
+          <li>데이터가 바이트 단위로 정렬돼 있다는 전제부터 의심해야 한다는 것</li>
+          <li>우연히 맞아떨어진 첫 결과가 틀린 가설을 굳힐 수 있다는 것</li>
+          <li>문서 없이 파일 비교만으로 구조를 알아내는 방법</li>
+          <li>C++의 파일 입출력과 비트 연산</li>
         </ul>
       </div>
     </div>
