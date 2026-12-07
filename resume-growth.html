@@ -422,7 +422,7 @@
       <div class="exp-block">
         <div class="exp-company-row">
           <span class="exp-company">퍼플아이오</span>
-          <span class="exp-period">2021.08 ~ 현재 (5년차)</span>
+          <span class="exp-period">2021.08 ~ 현재 (5년 4개월)</span>
         </div>
         <p class="exp-role">코오롱FnC 자회사 &middot; IT팀 / WMS 프론트엔드 개발자 &middot; 프론트 1명(단독) &middot; 백엔드 3명 &middot; 물류 운영팀 협업</p>
 
@@ -434,6 +434,8 @@
             <li>배송확정 성능 개선: 병목 분석 및 개선 방향 정의 &rarr; 중복 호출 제거, 가상 스크롤, 페이지네이션 설계, 백엔드 API 개선 리딩 &rarr; <span class="metric">57초 &rarr; 5초 (90%+ 개선)</span></li>
             <li>화주사별 로직 분기 + 반복 UI 공통 컴포넌트화로 <span class="metric">4개 화주사</span> 저비용 확장, 3PL 신규 모듈 전체 플로우 구축</li>
             <li>백엔드 3인&middot;물류 운영팀과 협업 &mdash; API 스펙&middot;DTO 사전 합의 프로세스를 정착시키고, 물류센터 현장 파견으로 실제 작업 흐름을 확인해 화면에 반영</li>
+            <li>PDA 대량 피킹 이동장비 분할 &mdash; 현장 제보를 운영 로그로 추적해 실제 작업 순서에 맞게 흐름을 재설계, 백엔드와 짝으로 운영 배포</li>
+            <li>정보보호 감사 대응 로그인 서약 절차 &mdash; 프론트엔드와 백엔드(Spring)를 함께 구현</li>
           </ul>
         </div>
 
@@ -446,12 +448,22 @@
         </div>
 
         <div class="exp-project">
+          <h4 class="exp-project-name">신규 창고 시스템 프론트엔드 구축 <span class="badge">New</span></h4>
+          <ul class="exp-items">
+            <li>데스크탑&middot;PDA를 한 도메인에서 서비스하는 신규 시스템의 프론트엔드를 단독 구축 중 &mdash; Next.js 16 + NextAuth + 서버 중계 구조, <span class="metric">화면 39개</span></li>
+            <li>타입 검사&middot;단위 테스트(Vitest, <span class="metric">테스트 파일 30개</span>)&middot;빌드를 한 명령으로 묶고, 전체 화면 순회&middot;시나리오&middot;화면 캡처 비교 e2e 점검 도구를 직접 작성</li>
+            <li>기획자 없이 가정으로 먼저 만들고 현업 시연&middot;검토로 고치는 방식으로 진행</li>
+          </ul>
+        </div>
+
+        <div class="exp-project">
           <h4 class="exp-project-name">AI 개발 워크플로 자동화 <span class="badge">AX</span></h4>
           <ul class="exp-items">
-            <li>이슈 티켓 &rarr; 코드 &rarr; MR &rarr; 테스트 문서 &rarr; 배포 요청까지 엔드투엔드 자동화 &mdash; <span class="metric">14개 자동화 도구</span>를 설계해 <span class="metric">4개월+ 팀 실무에 상시 적용</span></li>
-            <li>배포 1건에 따라붙던 MR 작성&middot;테스트 문서&middot;배포 요청&middot;티켓 등록(<span class="metric">회당 30분+</span>)을 단일 명령으로 통합, 주간 업무 보고도 자동 생성</li>
-            <li>Asana&middot;GitLab&middot;Slack&middot;Google Workspace API를 하나의 워크플로로 연결 &mdash; 티켓 폴링부터 배포 요청 발송까지 무인 처리</li>
-            <li>사고&middot;실수를 <span class="metric">6종 규칙 문서</span>로 체계화 &mdash; "실수 1건 = 방지책 1줄" 원칙으로 팀 지식을 누적, 담당자가 바뀌어도 동일 품질이 유지되도록 설계</li>
+            <li>이슈 티켓 &rarr; 코드 &rarr; MR &rarr; 테스트 문서 &rarr; 배포 요청 &rarr; 배포 후 점검&middot;정산까지를 Claude Code <span class="metric">스킬 18개</span>로 구성 &mdash; 2026.03부터 <span class="metric">9개월째 매일 실무에 사용</span>(작업 환경 저장소 커밋 800+)</li>
+            <li>배포 1건에 따라붙던 MR 작성&middot;테스트 문서&middot;배포 요청&middot;티켓 등록(<span class="metric">회당 30분+</span>)을 단일 명령으로 통합, 배포 후 기본 회귀 테스트와 주간 업무 보고도 자동화</li>
+            <li>Jira(이전 Asana)&middot;GitLab&middot;Slack&middot;Google Workspace를 하나의 흐름으로 연결 &mdash; 티켓 확인부터 배포 요청 발송까지 처리하되, 운영 배포 실행과 최종 승인은 사람이 하도록 경계를 둠</li>
+            <li>위험 지점은 규칙이 아니라 <strong>코드로 차단</strong> &mdash; 자격증명 유실을 막는 가드, 운영 DB 변경 쿼리 미실행, 운영 화면은 조회만 허용. 세션 시작 훅이 배포 여부를 감지해 후속 정리를 알림</li>
+            <li>사고&middot;실수를 "실수 1건 = 방지책 1줄" 원칙으로 <span class="metric">방지 규칙 50개</span>&middot;규칙 문서 8종에 누적 &mdash; 화면 수정 전에 기존 동작을 전수 추출하는 도구처럼 재발 방지를 도구로 전환하고, 새 담당자가 저장소만으로 일할 수 있게 온보딩 절차까지 문서화</li>
           </ul>
         </div>
 
@@ -541,6 +553,7 @@
           <span class="skill-label">Testing</span>
           <div class="skill-tags">
             <span class="skill-tag primary">Playwright</span>
+            <span class="skill-tag">Vitest</span>
             <span class="skill-tag">E2E</span>
             <span class="skill-tag">ESLint</span>
           </div>
@@ -550,7 +563,7 @@
           <div class="skill-tags">
             <span class="skill-tag primary">Claude Code</span>
             <span class="skill-tag primary">MCP</span>
-            <span class="skill-tag">Asana API</span>
+            <span class="skill-tag">Jira &middot; Asana</span>
             <span class="skill-tag">Slack API</span>
             <span class="skill-tag">Google Workspace API</span>
           </div>
