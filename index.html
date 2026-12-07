@@ -1148,6 +1148,7 @@
                 <li>현장 운영팀과 협업하여 RFID/바코드/다중바코드 스캔 워크플로우 설계 및 QA 테스트 매트릭스 작성</li>
                 <li>배송확정 페이지 5만건+ 조회 시 57초 소요 &rarr; 프론트 중복 호출 제거, 페이지네이션 전환, 가상 스크롤 적용 후 백엔드 API 재설계와 함께 <span class="metric">5초로 단축</span></li>
                 <li>동탄 물류센터 현장 파견 &mdash; 프린터/바코드 스캐너 하드웨어 연동 문제를 현장에서 직접 트러블슈팅</li>
+                <li>PDA 대량 피킹 이동장비 분할 &mdash; 현장 제보를 운영 로그로 추적해 실제 작업 순서에 맞게 흐름을 재설계, 백엔드와 짝으로 운영 배포</li>
               </ul>
             </div>
 
@@ -1197,6 +1198,17 @@
 
             <div class="exp-project">
               <div class="exp-project-header">
+                <span class="exp-project-name">신규 창고 시스템 프론트엔드 구축</span>
+                <span class="exp-project-badge">New</span>
+              </div>
+              <ul class="exp-project-items">
+                <li>데스크탑&middot;PDA를 한 도메인에서 서비스하는 신규 시스템의 프론트엔드를 단독 구축 중 &mdash; Next.js 16 + NextAuth + 서버 중계 구조, <span class="metric">화면 39개</span></li>
+                <li>타입 검사&middot;단위 테스트(Vitest)&middot;빌드를 한 명령으로 묶고, 전체 화면 순회&middot;시나리오&middot;화면 캡처 비교 e2e 점검 도구를 직접 작성</li>
+              </ul>
+            </div>
+
+            <div class="exp-project">
+              <div class="exp-project-header">
                 <span class="exp-project-name">AI 기반 개발 워크플로우 구축</span>
                 <span class="exp-project-badge">AI</span>
               </div>
@@ -1222,7 +1234,7 @@
             <div class="exp-project">
               <ul class="exp-project-items">
                 <li>서울예술대학교 실용음악과 트럼펫 전공</li>
-                <li>공군 작전사령부 군악대 복무 (2010.11 ~ 2012.11)</li>
+                <li>공군 작전사령부 군악대 복무</li>
                 <li>국내 주요 클럽 및 락 페스티벌 공연, 음반 녹음 세션 및 방송 활동</li>
               </ul>
             </div>
@@ -1266,7 +1278,7 @@
           </div>
           <div class="highlight-phase">
             <span class="highlight-tag result">Result</span>
-            <p><span class="metric">4개 화주사</span>(PAF, WAAC, BOSE, BNW)를 단일 시스템에서 안정적으로 운영.</p>
+            <p><span class="metric">4개 화주사</span>를 단일 시스템에서 안정적으로 운영.</p>
           </div>
         </div>
 
@@ -1396,11 +1408,12 @@
             <ul>
               <li>게임 Lua 소스코드에서 Claude Code로 데이터 구조 추출 &rarr; TypeScript 타입 기반 정적 데이터셋 구축</li>
               <li>Crock Pot 시뮬레이터 &mdash; 게임 내 Lua 로직을 분석하여 요리 결과 예측 재현</li>
+              <li>오픈 5개월 만에 누적 순 방문자 36,000명 &middot; 143개국 &middot; MAU 1.4만 &middot; 재방문율 34%</li>
               <li>기획/설계/프롬프팅에 집중하고, 구현은 AI와 협업 &mdash; 13개 언어 i18n, PWA, SEO까지 1인 완성</li>
             </ul>
           </div>
           <div class="project-tech">
-            <span>Next.js 15</span><span>TypeScript</span><span>Tailwind CSS</span><span>shadcn/ui</span><span>PWA</span>
+            <span>Next.js 16</span><span>TypeScript</span><span>Tailwind CSS</span><span>shadcn/ui</span><span>PWA</span>
           </div>
           <div class="project-links">
             <a href="https://dstcraft.com" target="_blank" rel="noopener">
@@ -1586,11 +1599,6 @@
           <p class="edu-period">2013 ~ 2017</p>
           <h3 class="edu-name">서울예술대학교</h3>
           <p class="edu-detail">실용음악과 트럼펫 전공</p>
-        </div>
-        <div class="edu-card">
-          <p class="edu-period">2005 ~ 2006</p>
-          <h3 class="edu-name">단국대학교</h3>
-          <p class="edu-detail">컴퓨터과학과 (중퇴)</p>
         </div>
       </div>
     </div>
